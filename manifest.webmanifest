@@ -1,0 +1,11 @@
+{
+  "name": "Dive Diary — 나만의 다이빙 로그북",
+  "short_name": "Dive Diary",
+  "description": "기기 안에 저장하는 개인 다이빙 로그북",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#082b3a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
